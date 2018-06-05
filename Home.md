@@ -73,3 +73,24 @@ python pix2pix.py --mode test --input_file 111111_1111111.jpg --checkpoint
 
 merge.py
 
+
+///////
+プロセッサ
+AMD Ryzen 7 1700 Eight-Core Processor 3.00GHz
+X　16
+
+実装メモリ
+8GB
+
+OS
+Windows 10(64 bit),
+
+ディスプレイアダプター
+NVIDIA GeForce GTX 1070
+
+GPU, cuda_9.0, cudnn-9.0
+Visual studio 2015 (v140)
+Anaconda,
+Python35,
+TensorFlow,
+Pix2pix
